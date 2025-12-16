@@ -33,3 +33,8 @@ To run this application locally, follow the instructions in the [Laravel documen
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+composer install
+npm install
+composer run dev
+php artisan migrate
+php artisan key:generate
